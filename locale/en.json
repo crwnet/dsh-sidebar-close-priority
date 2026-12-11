@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Close sidebar page first",
+    "description": "While the right sidebar is expanded, Cmd+W (the built-in \"Close current page or window\" command) closes the sidebar's current page instead of closing the whole window. With the sidebar collapsed, or with no closable page, the original behavior is kept.",
+    "detail": "docs/DETAIL.md"
+  }
+}

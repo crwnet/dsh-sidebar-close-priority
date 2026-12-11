@@ -1,0 +1,8 @@
+# dsh-sidebar-close-priority bundle patch: inserts the plugin row into the
+# profile roster. The browser half (exports "./client") wraps the built-in
+# page.close command so an expanded right sidebar's page closes before the
+# whole window.
+- insert:
+    - id: dsh-sidebar-close-priority
+      name: 'dsh-sidebar-close-priority'
+      config: {}
